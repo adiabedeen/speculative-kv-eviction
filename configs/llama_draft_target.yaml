@@ -1,0 +1,7 @@
+num_layers: 32
+num_heads: 32
+head_dim: 128
+sink_tokens: 4
+target_compression_ratio: 0.50
+kl_alignment_weight: 0.35
+gamma_speculative_steps: 5
